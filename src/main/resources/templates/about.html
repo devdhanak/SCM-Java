@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>this is about page</h1>
+    <hr />
+    <!-- using fragment -->
+    <!-- using insert fragment -->
+    <!-- <div th:insert="~{base :: parent}"></div> -->
+    <!-- using replace fragment -->
+    <div
+      th:replace="${isLogin} ? ~{base :: parent(~{::section})} : ~{base :: test}"
+    >
+      <section>
+        <h1>user is logged in</h1>
+        <p>this is dynamic content</p>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus
+          rem architecto, delectus impedit sint itaque corrupti qui inventore
+          placeat iusto molestias quasi repudiandae a mollitia.
+        </p>
+      </section>
+    </div>
+  </body>
+</html>
